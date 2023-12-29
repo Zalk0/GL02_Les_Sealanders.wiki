@@ -2,7 +2,7 @@
 
 Cette page est destinée aux développeurs qui auront à maintenir le code. Elle décrit l'organisation du programme et les pistes d'évolution à moyen terme de l'application.
 
-## Orgnanisation 
+## Organisation 
 ### Hiérarchie des fichiers
 Cette application est organisée comme suit : 
 ![hiérarchie](https://github.com/Zalk0/GL02_Les_Sealanders/blob/main/arbo.svg)
