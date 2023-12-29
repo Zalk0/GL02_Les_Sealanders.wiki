@@ -22,3 +22,5 @@ Cette application est organisée comme suit :
 ### Logique du code
 Pour ce qui est du fonctionnement du code en lui-même, comme dit précédemment, l'appel des fonctions se fait dans le fichier "CaporalCli.js", donc pour tout ajout de fonctionnalité cela devra passer par ce fichier en ajoutant une nouvelle commande. <br><br>Ensuite, lorsque la fonction est appelée, elle utilise un module qui est exporté du fichier JavaScript qui porte le même nom dans le dossier "fonctions". Ainsi, toutes les améliorations ou debug se feront directement dans le fichier du même nom.
 
+## Pistes d'évolution à moyen terme
+
