@@ -24,12 +24,12 @@ Pour ce qui est du fonctionnement du code en lui-même, comme dit précédemment
 
 ## Pistes d'évolution à moyen terme
 
-1. **Nouvelles fonctionnalités CLI :** Ajouter de nouvelles commandes CLI dans le fichier "CaporalCli.js" pour créer de nouvelles fonctionnalités à l'application. Ces commandes pourraient inclure des améliorations, des options de personnalisation ou des fonctionnalités spécifiques demandées par le client.
+1. **Nouvelles fonctionnalités CLI :** ajouter de nouvelles commandes CLI dans le fichier "CaporalCli.js" pour créer de nouvelles fonctionnalités à l'application. Ces commandes pourraient inclure des améliorations, des options de personnalisation ou des fonctionnalités spécifiques demandées par le client.
 
-2. **Amélioration de la doc :** Enrichir la documentation du code, en particulier au niveau des fichiers du dossier "fonctions". Ajouter des commentaires explicites, des exemples d'utilisation et des descriptions détaillées pour faciliter la compréhension du code par de futurs développeurs.
+2. **Amélioration de la doc :** enrichir la documentation du code, en particulier au niveau des fichiers du dossier "fonctions". Ajouter des commentaires explicites, des exemples d'utilisation et des descriptions détaillées pour faciliter la compréhension du code par de futurs développeurs.
 
-3. **Gestion des erreurs :** Renforcer la gestion des erreurs dans le code, via l'affichage de messages d'erreur clairs et intuitifs en cas de problèmes.
+3. **Gestion des erreurs :** renforcer la gestion des erreurs dans le code, via l'affichage de messages d'erreur clairs et intuitifs en cas de problèmes.
 
-4. **Optimisation des performances :** Évaluer et optimiser les performances du script de Parse. Cela permettrait une optimisation globale des requêtes de recherche et d'ajout.
+4. **Optimisation des performances :** évaluer et optimiser les performances du script de Parse. Cela permettrait une optimisation globale des requêtes de recherche et d'ajout.
 
-5. **Intégration d'une interface graphique :** Si l'application inclut une interface utilisateur, envisager des améliorations pour rendre l'expérience utilisateur plus conviviale. Cela peut impliquer des ajustements ergonomiques, des améliorations visuelles, ou même une refonte de l'interface pour une meilleure navigation.
+5. **Intégration d'une interface graphique :** envisager le développement d'une interface graphique. Cela permettrait un plus grand déploiement et une meilleure utilisation au près de personnes plus distantes de l'informatique. Des technologies comme Electron pourraient être utilisées, tout en réfléchissant à une Direction Artistique au projet (Mockup, etc...).
