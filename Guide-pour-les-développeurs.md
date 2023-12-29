@@ -24,3 +24,12 @@ Pour ce qui est du fonctionnement du code en lui-même, comme dit précédemment
 
 ## Pistes d'évolution à moyen terme
 
+1. **Nouvelles fonctionnalités CLI :** Ajouter de nouvelles commandes CLI dans le fichier "CaporalCli.js" pour créer de nouvelles fonctionnalités à l'application. Ces commandes pourraient inclure des améliorations, des options de personnalisation ou des fonctionnalités spécifiques demandées par le client.
+
+2. **Amélioration de la doc :** Enrichir la documentation du code, en particulier au niveau des fichiers du dossier "fonctions". Ajouter des commentaires explicites, des exemples d'utilisation et des descriptions détaillées pour faciliter la compréhension du code par de futurs développeurs.
+
+3. **Gestion des erreurs :** Renforcer la gestion des erreurs dans le code, via l'affichage de messages d'erreur clairs et intuitifs en cas de problèmes.
+
+4. **Optimisation des performances :** Évaluer et optimiser les performances du script de Parse. Cela permettrait une optimisation globale des requêtes de recherche et d'ajout.
+
+5. **Intégration d'une interface graphique :** Si l'application inclut une interface utilisateur, envisager des améliorations pour rendre l'expérience utilisateur plus conviviale. Cela peut impliquer des ajustements ergonomiques, des améliorations visuelles, ou même une refonte de l'interface pour une meilleure navigation.
